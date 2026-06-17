@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Split-Flap",
+        "description": "Verbinde deinen Split-Flap ESP-Hub.",
+        "data": {
+          "host": "IP-Adresse oder Hostname",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum Geraet fehlgeschlagen",
+      "invalid_settings": "Unerwartete Antwort von /settings"
+    },
+    "abort": {
+      "already_configured": "Geraet ist bereits eingerichtet"
+    }
+  }
+}

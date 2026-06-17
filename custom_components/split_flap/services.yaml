@@ -1,0 +1,15 @@
+reboot:
+  name: Reboot device
+  description: Reboot the Split-Flap ESP hub.
+
+reset_units:
+  name: Reset unit calibration
+  description: Trigger reset/calibration of connected units.
+
+start_ota:
+  name: Start OTA mode
+  description: Put the device in OTA update mode.
+
+reset_wifi:
+  name: Reset WiFi settings
+  description: Clear WiFi settings on the device.
